@@ -1,12 +1,12 @@
-# My preparation card — Frame prototype
+# My preparation card: Frame prototype
 
-Cycle 1 formative practice · Frame 0.1.3 · Learner's own words
+Cycle 1 formative practice · Frame 0.1.4 · Learner's own words
 
 **My evidence**
 
 {{learner_evidence_or_Not_stated}}
 
-**What they may be protecting — my hypothesis to investigate**
+**What they may be protecting: my hypothesis to investigate**
 
 {{learner_hypothesis_or_Not_stated}}
 

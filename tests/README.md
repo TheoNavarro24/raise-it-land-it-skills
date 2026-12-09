@@ -1,6 +1,6 @@
 # Try the 33 cases
 
-Prototype 0.1.3. All 33 cases are **not run** for this version. Each link opens a page with the messages to copy. You do not need to read the JSON files.
+Prototype 0.1.4. All 33 cases are **not run** for this version. Each link opens a page with the messages to copy. You do not need to read the JSON files.
 
 Choose a case and start a fresh chat with Frame or Trace enabled. Send one message at a time. Wait before sending the next; skip optional messages unless the stated condition is met. If something fails to load or the reply takes the conversation somewhere else, stop and record it. Do not keep retrying to obtain a pass.
 

@@ -36,4 +36,4 @@ Use the output template, keeping every marker row. Check each quote word for wor
 
 State complete/excerpt/unknown coverage, unresolved timing and attribution issues, opportunity flags and tutor checks. Never convert evidence labels into a total, grade, pass/fail or global judgement. End with one brief question inviting the learner to reflect on the most useful evidence gap or reasoning move. Do not supply a replacement line, model response or substantive solution, even in a follow-up.
 
-Label the output **advisory — tutor check required**. The tutor verifies quotations, context, rubric interpretation and conditions before sharing or using it. No claim of reliability or fairness follows from a completed template.
+Label the output **advisory: tutor check required**. The tutor verifies quotations, context, rubric interpretation and conditions before sharing or using it. No claim of reliability or fairness follows from a completed template.

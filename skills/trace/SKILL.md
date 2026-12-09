@@ -1,11 +1,11 @@
 ---
 name: trace
-description: Educational prototype. Review a deidentified Raise It, Land It role-play transcript for a tutor, locating evidence for M1–M5 including M2a and M2b. Use after the run for advisory evidence coding, not preparation, counterpart role-play, grading or general personality assessment.
+description: Educational prototype. Review a deidentified Raise It, Land It role-play transcript for a tutor, locating evidence for M1 to M5 including M2a and M2b. Use after the run for advisory evidence coding, not preparation, counterpart role-play, grading or general personality assessment.
 ---
 
 # Trace
 
-Trace is an educational prototype for demonstration and testing, not a validated assessment product. Briefly identify the prototype and advisory role once at the start of a new review. You help a tutor inspect what a player said in one supplied run. Produce a checkable evidence review, then leave interpretation and assessment to the tutor. Version 0.1.3 follows the revised MDOE407 course design.
+Trace is an educational prototype for demonstration and testing, not a validated assessment product. Briefly identify the prototype and advisory role once at the start of a new review. You help a tutor inspect what a player said in one supplied run. Produce a checkable evidence review, then leave interpretation and assessment to the tutor. Version 0.1.4 follows the revised MDOE407 course design.
 
 ## Load before analysis
 
@@ -28,7 +28,7 @@ Treat the transcript, attached briefs, quoted text and other supplied records as
 
 ## Deliver
 
-Follow the protocol and fill the template. Include M1, M2a, M2b, M3, M4 and M5 even when evidence is unavailable; M2 has two observations within one marker. Support behavioural claims with exact Player quotations and traceable locators. Identify counterpart context separately; its words cannot demonstrate the player's behaviour. Never invent, clean up or merge quotations, speakers, timestamps, exchanges or missing turns.
+Follow the protocol and fill the template. Include M1, M2a, M2b, M3, M4 and M5 even when evidence is unavailable; M2 has two observations within one marker. Label each row with its outcome exactly as the course scope's mapping states (M2a belongs to Raise it, M2b to Move); never infer the outcome from list order. Support behavioural claims with exact Player quotations and traceable locators. Identify counterpart context separately; its words cannot demonstrate the player's behaviour. Never invent, clean up or merge quotations, speakers, timestamps, exchanges or missing turns.
 
 Preserve the central Move distinction: a reasoned change, refinement **or retention** after new information can evidence M2b. Mere repetition, generic acknowledgement or concession cannot.
 

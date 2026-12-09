@@ -28,4 +28,4 @@ They need an app that supports custom Agent Skills. A GitHub link lets you downl
 
 Earlier versions produced some successful ChatGPT responses and some loading failures. The current test pack hasn't been run across different models or in a recipient's account. [Testing notes](VALIDATION.md) explain what we know so far.
 
-[Download version 0.1.3](https://github.com/TheoNavarro24/raise-it-land-it-skills/releases/tag/v0.1.3) · [Changes](CHANGELOG.md)
+[Download version 0.1.4](https://github.com/TheoNavarro24/raise-it-land-it-skills/releases/tag/v0.1.4) · [Changes](CHANGELOG.md)

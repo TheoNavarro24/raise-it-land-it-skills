@@ -6,8 +6,8 @@ The steps below follow the products' published instructions, checked on 26 Octob
 
 ## Using Claude
 
-1. Open [the downloads](https://github.com/TheoNavarro24/raise-it-land-it-skills/releases/tag/v0.1.3).
-2. Download **frame-agent-skill-0.1.3.zip** and **trace-agent-skill-0.1.3.zip**. Leave them zipped.
+1. Open [the downloads](https://github.com/TheoNavarro24/raise-it-land-it-skills/releases/tag/v0.1.4).
+2. Download **frame-agent-skill-0.1.4.zip** and **trace-agent-skill-0.1.4.zip**. Leave them zipped.
 3. In Claude, go to **Customize → Skills**. Click **+**, then **Create skill → Upload a skill**.
 4. Upload each ZIP separately and turn both skills on.
 5. Start a new chat. Ask Claude to use Frame or Trace, then follow [the Frame example](examples/frame-cycle1.md) or [the Trace example](examples/trace-demo.md).

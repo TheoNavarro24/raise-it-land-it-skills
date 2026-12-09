@@ -1,6 +1,6 @@
-# Trace prototype evidence review — advisory, tutor check required
+# Trace prototype evidence review (advisory: tutor check required)
 
-Prototype 0.1.3
+Prototype 0.1.4
 
 **Record:** [deidentified run label; cycle/episode/round if supplied]
 **Coverage:** [complete / excerpt / unknown; opening and close present or unknown]
@@ -9,12 +9,12 @@ Prototype 0.1.3
 
 | Marker | Evidence description | Player quote(s) and locator(s) | Interpretation and limit |
 |---|---|---|---|
-| M1 · Specific objection by exchange 2 | [rubric evidence label] | [exact wording or no usable quote] | [concern; timing established or unknown] |
-| M2a · Early revisability | [label] | [exact wording or no usable quote] | [relevant condition/knowledge limit; early placement] |
-| M2b · Reasoned response to information | [label] | [exact wording or no usable quote] | [new fact's significance; change/refinement/retention and reasons; remaining concern] |
-| M3 · Question and understanding | [label] | [question and understanding quotes separately, or missing element] | [what was investigated and what shows understanding] |
-| M4 · Evidence and priorities | [label] | [exact wording or no usable quote] | [facts/meaning, priorities/constraints or both distinguished] |
-| M5 · Complete decision | [label] | [decision, owner and review-condition quotes separately, or missing elements] | [agreement; feasibility evidenced / uncertain / contradicted and source; missing components; owned escalation if relevant] |
+| M1 · Specific objection by exchange 2 (Raise it) | [rubric evidence label] | [exact wording or no usable quote] | [concern; timing established or unknown] |
+| M2a · Early revisability (Raise it) | [label] | [exact wording or no usable quote] | [relevant condition/knowledge limit; early placement] |
+| M2b · Reasoned response to new information (Move) | [label] | [exact wording or no usable quote] | [new fact's significance; change/refinement/retention and reasons; remaining concern] |
+| M3 · Question and demonstrated understanding (Hold it open) | [label] | [question and understanding quotes separately, or missing element] | [what was investigated and what shows understanding] |
+| M4 · Evidence and priorities distinguished (Name it) | [label] | [exact wording or no usable quote] | [facts/meaning, priorities/constraints or both distinguished] |
+| M5 · Complete decision (Land it) | [label] | [decision, owner and review-condition quotes separately, or missing elements] | [agreement; feasibility evidenced / uncertain / contradicted and source; missing components; owned escalation if relevant] |
 
 **M5 component check:** [required even if the row has record or opportunity limits]
 

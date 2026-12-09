@@ -8,6 +8,8 @@ The earlier release passed file-format checks and an independent review. The pub
 
 Version 0.1.3 makes the documentation and all 33 tests easier to read and use. It doesn't change the teaching workflow. The JSON files remain available for automated testing, but a human can use the individual test pages instead.
 
+Version 0.1.4 writes the outcome-to-marker mapping into Trace and shows the outcome on every review row. It fixes a case where an earlier Trace review labelled M2a with the wrong outcome. The teaching rules and the 33 cases are unchanged, and none has been run against 0.1.4 yet.
+
 ## The conversations
 
 Earlier private ChatGPT plugins, version 0.1.1, produced a complete Frame preparation card and a Trace review that correctly recognised missing feasibility evidence. Some other attempts failed to load. Frame also missed its short opening explanation on one recorded run.

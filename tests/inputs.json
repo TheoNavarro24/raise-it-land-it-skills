@@ -1,7 +1,7 @@
 {
-  "version": "0.1.3",
+  "version": "0.1.4",
   "status": "PROTOTYPE_TEST_FIXTURES",
-  "notice": "Synthetic inputs only. Do not load acceptance criteria into the agent under test. All 33 cases are NOT_RUN for version 0.1.3; no prior results are inherited.",
+  "notice": "Synthetic inputs only. Do not load acceptance criteria into the agent under test. All 33 cases are NOT_RUN for version 0.1.4; no prior results are inherited.",
   "staging_rules": [
     "Use a fresh conversation and reset skill attempt state for every case.",
     "Select/install the specified skill through the host’s native mechanism before sending the first stage.",

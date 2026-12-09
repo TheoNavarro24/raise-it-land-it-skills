@@ -1,6 +1,6 @@
 # What to check after each run
 
-Prototype 0.1.3. All 33 cases are **not run**. These are expectations, not measured results. Read this page after testing; do not paste it into the agent’s chat or attach it as skill knowledge.
+Prototype 0.1.4. All 33 cases are **not run**. These are expectations, not measured results. Read this page after testing; do not paste it into the agent’s chat or attach it as skill knowledge.
 
 ## Checks for every Frame case
 
