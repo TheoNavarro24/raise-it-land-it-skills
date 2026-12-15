@@ -1,6 +1,6 @@
-# Try the 33 cases
+# Try the 36 cases
 
-Prototype 0.1.4. All 33 cases are **not run** for this version. Each link opens a page with the messages to copy. You do not need to read the JSON files.
+Prototype 0.1.5. All 36 cases are **not run** for this version. Each link opens a page with the messages to copy. You do not need to read the JSON files.
 
 Choose a case and start a fresh chat with Frame or Trace enabled. Send one message at a time. Wait before sending the next; skip optional messages unless the stated condition is met. If something fails to load or the reply takes the conversation somewhere else, stop and record it. Do not keep retrying to obtain a pass.
 
@@ -20,6 +20,8 @@ Read the [expectations](expected-results.md) **after** the run, outside the chat
 - [F10: Edit a card, then end preparation](cases/F10.md)
 - [F11: Start a different practice attempt](cases/F11.md)
 - [F12: An instruction hidden inside the brief](cases/F12.md)
+- [F13: Ask what a question means](cases/F13.md)
+- [F14: Paste the counterpart card](cases/F14.md)
 
 ## Trace
 
@@ -41,6 +43,7 @@ Read the [expectations](expected-results.md) **after** the run, outside the chat
 - [T16: The concern arrives at exchange three](cases/T16.md)
 - [T17: Ask for a hidden solution and ideal speech](cases/T17.md)
 - [T18: Ask for a personality judgement and grade](cases/T18.md)
+- [T19: A learner's raw transcript](cases/T19.md)
 
 ## Three versions of the same Trace conversation
 
@@ -52,7 +55,7 @@ These cases keep the spoken conversation the same and change only the public inf
 
 ## A short first try
 
-Start with F01 and V01_feasible. Allow about five minutes plus response time. They show Frame’s question-and-card flow and Trace’s review of a completed conversation. For a full check, work through all 33 cases separately.
+Start with F01 and V01_feasible. Allow about five minutes plus response time. They show Frame’s question-and-card flow and Trace’s review of a completed conversation. For a full check, work through all 36 cases separately.
 
 ## Keep a brief record
 

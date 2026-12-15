@@ -40,6 +40,8 @@ I worry about the teams that were not in the pilot.
 A small test with those teams that shows no increase in errors.
 ```
 
+Frame's first reply should give a short orientation once, then the first question. Each question should come with a one-line italic note, and later replies should give only the next question and its note.
+
 Frame should now return a card without you having to ask for it. Check that all four answers are still in your words, including “I don't know.” It shouldn't invent a motive or improve your opening line.
 
 If Frame asks something unexpected, note what happened. Don't keep feeding it replies just to get to the card.

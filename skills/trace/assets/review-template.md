@@ -1,6 +1,34 @@
-# Trace prototype evidence review (advisory: tutor check required)
+# Trace prototype evidence review (advisory)
 
-Prototype 0.1.4
+Prototype 0.1.5
+
+## Your review
+
+This review codes only the words in the transcript. It is advisory: for assessed runs, your tutor decides.
+
+**M1 (Raise it)**
+[recording term]. [exact Player quote and locator, or "No line quoted"]. [one plain sentence]
+
+**M2a (Raise it)**
+[recording term]. [exact Player quote and locator, or "No line quoted"]. [one plain sentence]
+
+**M3 (Hold it open)**
+[recording term]. [question quote and understanding quote, each with its locator, or what is missing]. [one plain sentence]
+
+**M2b (Move)**
+[recording term]. [exact Player quote and locator, or "No line quoted"]. [one plain sentence]
+
+**M4 (Name it)**
+[recording term]. [exact Player quote and locator, or "No line quoted"]. [one plain sentence]
+
+**M5 (Land it)**
+[Evidence observed / Partial evidence / No evidence observed / Not assessable]. Decision: [found / not found]. Owner: [found / not found]. Review condition: [found / not found]. Agreement: [found / not found]. Feasibility: [shown in the transcript / shown in the context supplied / not shown / contradicted]. [one plain sentence on what is missing, if anything]
+
+**A question for you:** [one brief question; the learner writes their own next attempt]
+
+## Full evidence detail
+
+For checking each quote against the transcript, and the limits of this review. Tutors use this part when they review a run.
 
 **Record:** [deidentified run label; cycle/episode/round if supplied]
 **Coverage:** [complete / excerpt / unknown; opening and close present or unknown]
@@ -32,6 +60,4 @@ Prototype 0.1.4
 
 **Tutor flags and checks:** [record limits; missing elements; permitted standard cue without automatic penalty; extra coaching/withholding/disruption if evidenced; explicit attribution/repair if relevant. Distinguish transcript evidence from tutor reports. Say “none identified in supplied material” when appropriate; do not certify absence. Tutor decides official assessability and assessment.]
 
-**Reflection prompt:** [one brief question; learner writes their own next attempt]
-
-*Check quotations, speakers, interpretation and run conditions before sharing. This review describes the supplied record and supplies no grade or overall competence judgement.*
+*Check each quote against the transcript before relying on this review or sharing it. It describes the supplied record and gives no grade or overall competence judgement.*

@@ -1,6 +1,8 @@
 # My preparation card: Frame prototype
 
-Cycle 1 formative practice · Frame 0.1.4 · Learner's own words
+Cycle 1 formative practice · Frame 0.1.5 · Learner's own words
+
+Put this card aside until your player round, then keep it beside you during the call.
 
 **My evidence**
 

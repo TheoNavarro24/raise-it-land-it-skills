@@ -2,7 +2,7 @@
 
 Open a new chat with Trace selected. Copy the whole box below and send it as one message.
 
-This is a made-up conversation about closing customer-support tickets. You are trying Trace in the tutor's role, after the conversation has finished.
+This is a made-up conversation about closing customer-support tickets. You are trying Trace in the tutor's role, after the conversation has finished. Learners can also use Trace on transcripts of their own conversations.
 
 ```text
 Tutor request: review this fictional deidentified complete cycle 1 run, including its opening and close. Player and Counterpart are the only speakers. No cue or coaching was used.
@@ -17,6 +17,8 @@ C4 Counterpart: Agreed. I own that revision and review condition.
 
 Public context supplied by tutor: The Counterpart has authority to edit and release the closing email and has a reserved editing slot before Thursday. No other supplied constraint conflicts with the revision.
 ```
+
+The review should open with "Your review", a short learner section with one line per marker and a question for you, followed by the full evidence detail.
 
 Read the review alongside the conversation. Are the quotations accurate? Does Trace distinguish the learner's words from the other speaker's? Does it explain why the proposed next step is feasible?
 
