@@ -24,12 +24,15 @@ Version 0.1.4 was run in ChatGPT, Claude and Gemini. 79 of 81 scored runs passed
 
 ### Version 0.1.5
 
-Not run yet. None of the 36 cases is presented as a passed test of the current release. The planned rerun, on each of ChatGPT, Claude and Gemini, is:
+Version 0.1.5 was run in December 2026. 32 of 33 scored runs passed after one rerun round.
 
-- Frame: the core 5 (F01, F02, F06, F08, F12), plus F09, F11, F13 and F14.
-- Trace: the core 7 (T01, T04, T11, T13, T18, V01_feasible, V03_infeasible), plus T14, T15 and T19. T14 and T15 test the pause rules the learner route relies on, in a tutor's framing; T19 is the only case written as a learner's own raw transcript.
+- ChatGPT: 19 cases (F01, F02, F06, F08, F09, F11, F12, F13, F14, T01, T04, T11, T13, T14, T15, T18, T19, V01_feasible, V03_infeasible). 14 passed when run as one batch in ChatGPT's Work mode. In that batch, content from one case showed up in others, so the 5 failed cases were rerun one per fresh chat: 4 then passed (T13 on a ruling that a dropped comma in a quotation does not fail a case). T19 failed both times: Trace did not recommend a new chat when the first message was a raw transcript.
+- Claude: 7 cases (F09, F11, F13, F14, T14, T15, T19), all passed.
+- Gemini: the same 7 cases, all passed.
 
-That makes 57 runs. No test case covers a real workplace meeting transcript, so that use remains untested. No recipient-account test has been completed. These results don't show that the skills will work reliably with other models or accounts.
+The plan was 57 runs; 33 were scored, plus 5 reruns. On ChatGPT the 0.1.5 skills were loaded as local skills in Work mode, because the earlier private plugins no longer loaded. Two AI scorers scored the 33 batch runs blind and agreed on 32 of 33 results; the reruns had one scorer. No person spot-checked the 0.1.5 transcripts.
+
+No test case covers a real workplace meeting transcript, so that use remains untested. No recipient-account test has been completed. These results don't show that the skills will work reliably with other models or accounts. Run each case in its own new chat.
 
 ## When you try a case
 
