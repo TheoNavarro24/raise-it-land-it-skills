@@ -22,7 +22,7 @@ Driven by the 0.1.4 test results: two Frame cases (F09, F11) failed on ChatGPT, 
 
 ### Tests
 - **Added:** F13 (asking what a question means), F14 (pasting the counterpart card) and T19 (a learner's raw transcript), making 36 cases.
-- **Changed:** the shared Frame and Trace checks, F09, F11 and T14. All cases are not run for 0.1.5.
+- **Changed:** the shared Frame and Trace checks, F09, F11 and T14. Test results: see [VALIDATION.md](VALIDATION.md).
 
 ### Known issues
 - Real-meeting use is supported but untested: no real transcripts or testers were available, and no test case covers it.
@@ -31,7 +31,7 @@ Driven by the 0.1.4 test results: two Frame cases (F09, F11) failed on ChatGPT, 
 
 ## 0.1.4 (9 December 2026)
 
-Write the outcome-to-marker mapping into Trace (Raise it: M1 and M2a; Hold it open: M3; Name it: M4; Move: M2b; Land it: M5) and show the outcome on every review row, so the outcome is never inferred from list order. Make the review template's marker names match the rubric exactly. Remove dashes from visible output headings. Update version labels. No change to the Frame workflow, Trace evidence rules or the 33 cases; all cases are not run for 0.1.4.
+Write the outcome-to-marker mapping into Trace (Raise it: M1 and M2a; Hold it open: M3; Name it: M4; Move: M2b; Land it: M5) and show the outcome on every review row, so the outcome is never inferred from list order. Make the review template's marker names match the rubric exactly. Remove dashes from visible output headings. Update version labels. No change to the Frame workflow, Trace evidence rules or the 33 cases. Test results: see [VALIDATION.md](VALIDATION.md).
 
 ## 0.1.3 (26 October 2026)
 

@@ -26,7 +26,7 @@ These are prototypes, not finished teaching tools. Frame is for the first practi
 
 They need an app that supports custom Agent Skills. A GitHub link lets you download the files; it doesn't open a ready-to-use chatbot in ChatGPT. [The installation guide](INSTALL.md) explains the available routes.
 
-Version 0.1.4 was tested in ChatGPT, Claude and Gemini. Version 0.1.5 hasn't been run yet, and no version has been tested in a recipient's account. [Testing notes](VALIDATION.md) explain what we know so far.
+Versions 0.1.4 and 0.1.5 were tested in ChatGPT, Claude and Gemini. No version has been tested in a recipient's account. [Testing notes](VALIDATION.md) give the results.
 
 ## Setup notes
 

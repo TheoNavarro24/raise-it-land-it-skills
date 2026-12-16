@@ -40,4 +40,4 @@ Keep a note of the case number, app/model and what happened. Save the response i
 
 The [test pages](tests/README.md) link to checks you can use after each run. These are intended outcomes, not prerecorded model answers. Don't send the checks to the tool you're testing.
 
-This project hasn't been evaluated for learning effectiveness or assessment reliability. When Frame is used in the session, the facilitator still controls preparation time; the tutor still checks the evidence and makes assessment decisions.
+This project hasn't been evaluated for learning effectiveness or assessment reliability. Learners use Frame on their own, before session 1 or in its preparation window. The tutor still checks the evidence and makes assessment decisions.
