@@ -30,7 +30,7 @@ Version 0.1.5 was run in December 2026. 28 of 33 scored runs passed first time. 
 - Claude: 7 cases (F09, F11, F13, F14, T14, T15, T19), all passed.
 - Gemini: the same 7 cases, all passed.
 
-The plan was 57 runs; 33 were scored, plus 5 reruns. On ChatGPT the 0.1.5 skills were loaded as local skills in Work mode, because the earlier private plugins no longer loaded. Two AI scorers scored the 33 batch runs blind and agreed on 32 of 33 results; the reruns had one scorer. No person spot-checked the 0.1.5 transcripts.
+The plan was 57 runs; 33 were scored, plus 5 reruns. On ChatGPT the 0.1.5 skills were loaded as local skills in Work mode, because the earlier private plugins no longer loaded. Two AI scorers scored the 33 batch runs blind and agreed on 32 of 33 results. Two AI scorers also scored the 5 reruns, the second blind, and agreed on all 5. No person spot-checked the 0.1.5 transcripts.
 
 No test case covers a real workplace meeting transcript, so that use remains untested. No recipient-account test has been completed. These results don't show that the skills will work reliably with other models or accounts. Run each case in its own new chat.
 
