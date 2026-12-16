@@ -24,7 +24,7 @@ Version 0.1.4 was run in ChatGPT, Claude and Gemini. 79 of 81 scored runs passed
 
 ### Version 0.1.5
 
-Version 0.1.5 was run in December 2026. 32 of 33 scored runs passed after one rerun round.
+Version 0.1.5 was run in December 2026. 28 of 33 scored runs passed first time. 4 of the 5 failures passed when rerun one per fresh chat.
 
 - ChatGPT: 19 cases (F01, F02, F06, F08, F09, F11, F12, F13, F14, T01, T04, T11, T13, T14, T15, T18, T19, V01_feasible, V03_infeasible). 14 passed when run as one batch in ChatGPT's Work mode. In that batch, content from one case showed up in others, so the 5 failed cases were rerun one per fresh chat: 4 then passed (T13 on a ruling that a dropped comma in a quotation does not fail a case). T19 failed both times: Trace did not recommend a new chat when the first message was a raw transcript.
 - Claude: 7 cases (F09, F11, F13, F14, T14, T15, T19), all passed.
